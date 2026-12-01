@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1765,
-  "relationshipCount": 4107,
+  "entityCount": 1766,
+  "relationshipCount": 4117,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -1645,9 +1645,9 @@
       "total": 2
     },
     "anna-paulina-luna": {
-      "incoming": 5,
+      "incoming": 6,
       "outgoing": 3,
-      "total": 8
+      "total": 9
     },
     "area-51": {
       "incoming": 15,
@@ -1810,9 +1810,9 @@
       "total": 1
     },
     "christopher-mellon": {
-      "incoming": 5,
+      "incoming": 6,
       "outgoing": 6,
-      "total": 11
+      "total": 12
     },
     "christopher-sharp": {
       "incoming": 1,
@@ -6015,9 +6015,9 @@
       "total": 6
     },
     "congressional-oversight": {
-      "incoming": 48,
+      "incoming": 49,
       "outgoing": 1,
-      "total": 49
+      "total": 50
     },
     "consciousness": {
       "incoming": 0,
@@ -6135,9 +6135,9 @@
       "total": 2
     },
     "defense-intelligence-agency": {
-      "incoming": 12,
+      "incoming": 13,
       "outgoing": 2,
-      "total": 14
+      "total": 15
     },
     "department-of-defense": {
       "incoming": 58,
@@ -6240,9 +6240,9 @@
       "total": 2
     },
     "eric-burlison": {
-      "incoming": 5,
+      "incoming": 6,
       "outgoing": 2,
-      "total": 7
+      "total": 8
     },
     "eric-davis": {
       "incoming": 3,
@@ -6370,9 +6370,9 @@
       "total": 2
     },
     "george-knapp": {
-      "incoming": 128,
+      "incoming": 129,
       "outgoing": 10,
-      "total": 138
+      "total": 139
     },
     "glenn-gaffney": {
       "incoming": 1,
@@ -7230,9 +7230,9 @@
       "total": 30
     },
     "pursue": {
-      "incoming": 10,
+      "incoming": 11,
       "outgoing": 6,
-      "total": 16
+      "total": 17
     },
     "queensland-saucer-nests": {
       "incoming": 1,
@@ -7500,9 +7500,9 @@
       "total": 1
     },
     "soviet-ufo-programs": {
-      "incoming": 1,
+      "incoming": 2,
       "outgoing": 0,
-      "total": 1
+      "total": 2
     },
     "space-based-uap": {
       "incoming": 1,
@@ -7570,9 +7570,9 @@
       "total": 3
     },
     "thread-3-program": {
-      "incoming": 1,
+      "incoming": 2,
       "outgoing": 0,
-      "total": 1
+      "total": 2
     },
     "tic-tac-uap": {
       "incoming": 1,
@@ -7580,9 +7580,9 @@
       "total": 1
     },
     "tim-burchett": {
-      "incoming": 5,
+      "incoming": 6,
       "outgoing": 1,
-      "total": 6
+      "total": 7
     },
     "tim-gallaudet": {
       "incoming": 1,
@@ -8828,6 +8828,11 @@
       "incoming": 0,
       "outgoing": 6,
       "total": 6
+    },
+    "record-2026-congressional-uap-records-request": {
+      "incoming": 0,
+      "outgoing": 10,
+      "total": 10
     }
   },
   "unresolvedRelationships": [

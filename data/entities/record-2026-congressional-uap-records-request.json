@@ -1,0 +1,73 @@
+{
+  "id": "record-2026-congressional-uap-records-request",
+  "type": "document",
+  "entitySubtype": "Reported Congressional Correspondence",
+  "name": "November 2026 Congressional UAP Records Request",
+  "summary": "Five lawmakers reportedly seek six UAP intelligence files involving triangular objects and Soviet-era research. Explore the evidence and unanswered questions.",
+  "date": "2026-11-20",
+  "status": "Reported; original correspondence not independently verified",
+  "destinationPage": true,
+  "visibleInDirectory": true,
+  "searchable": true,
+  "taxonomyStatus": "canonical",
+  "articleUrl": "/news/congress-six-unreleased-ufo-files.html",
+  "relationships": [
+    {
+      "type": "related_to",
+      "target": "congressional-oversight",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "defense-intelligence-agency",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "pursue",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "george-knapp",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "soviet-ufo-programs",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "thread-3-program",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "eric-burlison",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "anna-paulina-luna",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "tim-burchett",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    },
+    {
+      "type": "related_to",
+      "target": "christopher-mellon",
+      "role": "Reported request or contextual connection; original letters pending verification"
+    }
+  ],
+  "referenceSources": [
+    {
+      "label": "New York Post reporting",
+      "url": "https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/",
+      "sourceType": "article"
+    }
+  ]
+}

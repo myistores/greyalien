@@ -1883,7 +1883,7 @@
         "meta": {
           "type": "references_hearing",
           "target": "2023-07-13-uap-disclosure-act-consideration",
-          "context": "Discussion of congressional pressure surrounding the Schumer–Rounds amendment"
+          "context": "Discussion of congressional pressure surrounding the Schumer\u2013Rounds amendment"
         }
       },
       {
@@ -1977,7 +1977,7 @@
           "type": "references_case",
           "target": "2023-07-26-house-oversight-uap",
           "role": "context",
-          "context": "Follows Grusch’s public congressional testimony"
+          "context": "Follows Grusch\u2019s public congressional testimony"
         }
       },
       {
@@ -7324,7 +7324,7 @@
           "type": "appeared_in",
           "target": "2025-weaponized-episode-69",
           "role": "guest",
-          "context": "Subject of Ralph Blumenthal’s discussion"
+          "context": "Subject of Ralph Blumenthal\u2019s discussion"
         }
       },
       {
@@ -10529,6 +10529,15 @@
           "target": "anna-paulina-luna",
           "role": "interview participant"
         }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "anna-paulina-luna",
+          "role": "Reported request or contextual connection; original letters pending verification"
+        }
       }
     ],
     "area-51": [
@@ -11272,7 +11281,7 @@
           "type": "timeline_connection",
           "target": "bob-lazar",
           "role": "primary_subject",
-          "context": "Anonymous interview subject using the name “Dennis”"
+          "context": "Anonymous interview subject using the name \u201cDennis\u201d"
         }
       },
       {
@@ -12510,6 +12519,15 @@
           "type": "affiliated_with",
           "target": "christopher-mellon",
           "role": "National Security Affairs Advisor"
+        }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "christopher-mellon",
+          "role": "Reported request or contextual connection; original letters pending verification"
         }
       }
     ],
@@ -14276,7 +14294,7 @@
         "meta": {
           "type": "references_claim",
           "target": "claim-roswell-technology-transfer",
-          "context": "The episode revisits Corso’s alleged technology-transfer account"
+          "context": "The episode revisits Corso\u2019s alleged technology-transfer account"
         }
       },
       {
@@ -15957,6 +15975,15 @@
           "type": "discussed_topic",
           "target": "congressional-oversight"
         }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "congressional-oversight",
+          "role": "Reported request or contextual connection; original letters pending verification"
+        }
       }
     ],
     "consciousness": [],
@@ -16234,7 +16261,7 @@
           "type": "references_person",
           "target": "david-fravor",
           "role": "primary_subject",
-          "context": "Fravor’s account of the 2004 Nimitz encounter was featured in the reporting"
+          "context": "Fravor\u2019s account of the 2004 Nimitz encounter was featured in the reporting"
         }
       },
       {
@@ -16423,7 +16450,7 @@
           "type": "features_person",
           "target": "david-grusch",
           "role": "subject",
-          "context": "The episode reviews Grusch’s recent public comments and disclosure-related developments"
+          "context": "The episode reviews Grusch\u2019s recent public comments and disclosure-related developments"
         }
       },
       {
@@ -16643,6 +16670,15 @@
           "type": "related_to",
           "target": "defense-intelligence-agency",
           "role": "Documentary context; proposed facility, not verified construction or recovery"
+        }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "defense-intelligence-agency",
+          "role": "Reported request or contextual connection; original letters pending verification"
         }
       }
     ],
@@ -17897,6 +17933,15 @@
           "target": "eric-burlison",
           "role": "guest",
           "context": "Featured episode participant"
+        }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "eric-burlison",
+          "role": "Reported request or contextual connection; original letters pending verification"
         }
       }
     ],
@@ -19807,6 +19852,15 @@
           "role": "host",
           "context": "WEAPONIZED co-host"
         }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "george-knapp",
+          "role": "Reported request or contextual connection; original letters pending verification"
+        }
       }
     ],
     "glenn-gaffney": [
@@ -21285,7 +21339,7 @@
           "type": "features_person",
           "target": "harry-reid",
           "role": "subject",
-          "context": "Assessment of media coverage following Reid’s death"
+          "context": "Assessment of media coverage following Reid\u2019s death"
         }
       },
       {
@@ -22564,7 +22618,7 @@
           "type": "timeline_connection",
           "target": "j-allen-hynek",
           "role": "co_author",
-          "context": "Co-authored the publication with Jacques Vallée"
+          "context": "Co-authored the publication with Jacques Vall\u00e9e"
         }
       }
     ],
@@ -24630,7 +24684,7 @@
         "meta": {
           "type": "references_organization",
           "target": "liberation-times",
-          "context": "Chris Sharp’s publication and reporting are highlighted"
+          "context": "Chris Sharp\u2019s publication and reporting are highlighted"
         }
       },
       {
@@ -26544,7 +26598,7 @@
         "meta": {
           "type": "references_organization",
           "target": "national-institute-for-discovery-science",
-          "context": "Alexander’s work with NIDS is discussed"
+          "context": "Alexander\u2019s work with NIDS is discussed"
         }
       },
       {
@@ -27615,7 +27669,7 @@
           "type": "features_person",
           "target": "philip-j-corso",
           "role": "subject",
-          "context": "Alexander assesses Corso’s account"
+          "context": "Alexander assesses Corso\u2019s account"
         }
       },
       {
@@ -27901,7 +27955,7 @@
         "meta": {
           "type": "references_publication",
           "target": "publication-2025-european-uap-barometer-2019-2024",
-          "context": "Version 1.0 extends the previous 2019–2024 Barometer with 2025 data, new reporting channels and a pilot unresolved-case inventory.",
+          "context": "Version 1.0 extends the previous 2019\u20132024 Barometer with 2025 data, new reporting channels and a pilot unresolved-case inventory.",
           "role": "updates"
         }
       },
@@ -28006,7 +28060,7 @@
         "meta": {
           "type": "references_publication",
           "target": "publication-2026-european-uap-barometer-2020-2025",
-          "context": "The organization or platform is an identified data source in the 2020–2025 European UAP Barometer.",
+          "context": "The organization or platform is an identified data source in the 2020\u20132025 European UAP Barometer.",
           "role": "data provider"
         }
       },
@@ -28025,7 +28079,7 @@
         "meta": {
           "type": "references_publication",
           "target": "publication-2026-european-uap-barometer-2020-2025",
-          "context": "The organization or platform is an identified data source in the 2020–2025 European UAP Barometer.",
+          "context": "The organization or platform is an identified data source in the 2020\u20132025 European UAP Barometer.",
           "role": "data provider"
         }
       },
@@ -28035,7 +28089,7 @@
         "meta": {
           "type": "references_publication",
           "target": "publication-2026-european-uap-barometer-2020-2025",
-          "context": "The organization or platform is an identified data source in the 2020–2025 European UAP Barometer.",
+          "context": "The organization or platform is an identified data source in the 2020\u20132025 European UAP Barometer.",
           "role": "data provider"
         }
       },
@@ -28045,7 +28099,7 @@
         "meta": {
           "type": "references_publication",
           "target": "publication-2026-european-uap-barometer-2020-2025",
-          "context": "The organization or platform is an identified data source in the 2020–2025 European UAP Barometer.",
+          "context": "The organization or platform is an identified data source in the 2020\u20132025 European UAP Barometer.",
           "role": "data provider"
         }
       },
@@ -28905,6 +28959,15 @@
           "type": "related_to",
           "target": "pursue",
           "role": "Documentary context; proposed facility, not verified construction or recovery"
+        }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "pursue",
+          "role": "Reported request or contextual connection; original letters pending verification"
         }
       }
     ],
@@ -30486,7 +30549,7 @@
           "type": "event_for",
           "target": "ryan-graves",
           "role": "creator",
-          "context": "Graves announced and led the organization’s launch"
+          "context": "Graves announced and led the organization\u2019s launch"
         }
       },
       {
@@ -31438,7 +31501,7 @@
           "type": "timeline_connection",
           "target": "scientific-investigation",
           "role": "related_topic",
-          "context": "Public account of Lazar’s technical work"
+          "context": "Public account of Lazar\u2019s technical work"
         }
       },
       {
@@ -31802,7 +31865,7 @@
         "meta": {
           "type": "discussed_case",
           "target": "skinwalker-ranch",
-          "context": "Alexander’s connection to Robert Bigelow and Skinwalker Ranch is discussed"
+          "context": "Alexander\u2019s connection to Robert Bigelow and Skinwalker Ranch is discussed"
         }
       },
       {
@@ -31885,7 +31948,7 @@
         "meta": {
           "type": "references_organization",
           "target": "sol-foundation",
-          "context": "Discussion of the organization’s inaugural research and policy symposium"
+          "context": "Discussion of the organization\u2019s inaugural research and policy symposium"
         }
       },
       {
@@ -32324,6 +32387,15 @@
           "type": "discussed_topic",
           "target": "soviet-ufo-programs"
         }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "soviet-ufo-programs",
+          "role": "Reported request or contextual connection; original letters pending verification"
+        }
       }
     ],
     "space-based-uap": [
@@ -32645,6 +32717,15 @@
           "type": "discussed_topic",
           "target": "thread-3-program"
         }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "thread-3-program",
+          "role": "Reported request or contextual connection; original letters pending verification"
+        }
       }
     ],
     "tic-tac-uap": [
@@ -32706,6 +32787,15 @@
           "target": "tim-burchett",
           "role": "subject",
           "context": "Discussed in the episode"
+        }
+      },
+      {
+        "source": "record-2026-congressional-uap-records-request",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "tim-burchett",
+          "role": "Reported request or contextual connection; original letters pending verification"
         }
       }
     ],
@@ -35027,7 +35117,7 @@
           "type": "timeline_connection",
           "target": "uap-task-force",
           "role": "related_organization",
-          "context": "Government UAP office supported during Nell’s Army assignment"
+          "context": "Government UAP office supported during Nell\u2019s Army assignment"
         }
       },
       {
@@ -37321,7 +37411,7 @@
           "type": "references_person",
           "target": "wesley-watters",
           "role": "lead author",
-          "context": "Wesley Andrés Watters is the corresponding and lead-listed author of the PASA accepted manuscript."
+          "context": "Wesley Andr\u00e9s Watters is the corresponding and lead-listed author of the PASA accepted manuscript."
         }
       }
     ],
