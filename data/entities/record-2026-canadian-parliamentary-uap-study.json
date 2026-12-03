@@ -1,0 +1,58 @@
+{
+  "id": "record-2026-canadian-parliamentary-uap-study",
+  "type": "document",
+  "entitySubtype": "Parliamentary Study",
+  "name": "Canadian Parliamentary UAP Study (2026–2027)",
+  "summary": "Canada’s parliamentary committee will examine the Sky Canada report, proposed UAP reporting reforms and public participation. Expert hearings are expected in 2027.",
+  "date": "2026-11-26",
+  "status": "Motion adopted; hearings anticipated, dates unconfirmed",
+  "destinationPage": true,
+  "visibleInDirectory": true,
+  "searchable": true,
+  "taxonomyStatus": "canonical",
+  "articleUrl": "/news/canada-parliament-ufo-study-2027.html",
+  "relationships": [
+    {
+      "type": "related_to",
+      "target": "aaro",
+      "role": "Comparative framework"
+    },
+    {
+      "type": "related_to",
+      "target": "2023-nasa-uap-independent-study-report",
+      "role": "Comparative scientific framework"
+    },
+    {
+      "type": "related_to",
+      "target": "geipan",
+      "role": "Comparative reporting framework"
+    },
+    {
+      "type": "related_to",
+      "target": "aviation-safety",
+      "role": "Study subject"
+    },
+    {
+      "type": "related_to",
+      "target": "congressional-oversight",
+      "role": "Comparative oversight topic"
+    },
+    {
+      "type": "related_to",
+      "target": "record-2026-congressional-uap-records-request",
+      "role": "Related US coverage"
+    }
+  ],
+  "referenceSources": [
+    {
+      "label": "Official committee minutes",
+      "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-51/minutes",
+      "sourceType": "document"
+    },
+    {
+      "label": "Sky Canada report",
+      "url": "https://www.science.gc.ca/site/science/sites/default/files/documents/sky-canada-report.pdf",
+      "sourceType": "document"
+    }
+  ]
+}
