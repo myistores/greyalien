@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1767,
-  "relationshipCount": 4123,
+  "entityCount": 1768,
+  "relationshipCount": 4128,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -6475,9 +6475,9 @@
       "total": 3
     },
     "image-video-analysis": {
-      "incoming": 26,
+      "incoming": 27,
       "outgoing": 4,
-      "total": 30
+      "total": 31
     },
     "immaculate-constellation": {
       "incoming": 13,
@@ -6545,9 +6545,9 @@
       "total": 9
     },
     "jacob-haqq-misra": {
-      "incoming": 2,
+      "incoming": 3,
       "outgoing": 2,
-      "total": 4
+      "total": 5
     },
     "jacques-vallee": {
       "incoming": 8,
@@ -7110,9 +7110,9 @@
       "total": 5
     },
     "parallax-apparent-motion": {
-      "incoming": 6,
+      "incoming": 7,
       "outgoing": 4,
-      "total": 10
+      "total": 11
     },
     "paranormal-phenomena": {
       "incoming": 1,
@@ -7205,9 +7205,9 @@
       "total": 28
     },
     "publication-2026-limits-velocity-recovery-pursue": {
-      "incoming": 12,
+      "incoming": 13,
       "outgoing": 12,
-      "total": 24
+      "total": 25
     },
     "publication-2026-machine-learning-historical-transients": {
       "incoming": 14,
@@ -7220,9 +7220,9 @@
       "total": 35
     },
     "publication-2026-six-infrared-objects-bird-wingbeat-analysis": {
-      "incoming": 22,
+      "incoming": 23,
       "outgoing": 22,
-      "total": 44
+      "total": 45
     },
     "publication-2026-slysh-haloes-cold-computing-technosignature": {
       "incoming": 15,
@@ -8838,6 +8838,11 @@
       "incoming": 0,
       "outgoing": 6,
       "total": 6
+    },
+    "mcdonald-uap-toolkit": {
+      "incoming": 0,
+      "outgoing": 5,
+      "total": 5
     }
   },
   "unresolvedRelationships": [

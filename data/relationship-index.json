@@ -22274,6 +22274,15 @@
           "confidenceGrade": "A",
           "confidenceScore": 99
         }
+      },
+      {
+        "source": "mcdonald-uap-toolkit",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "image-video-analysis",
+          "role": "research method"
+        }
       }
     ],
     "immaculate-constellation": [
@@ -22684,6 +22693,15 @@
           "type": "references_person",
           "target": "jacob-haqq-misra",
           "role": "author"
+        }
+      },
+      {
+        "source": "mcdonald-uap-toolkit",
+        "type": "references_person",
+        "meta": {
+          "type": "references_person",
+          "target": "jacob-haqq-misra",
+          "role": "creator"
         }
       }
     ],
@@ -28294,6 +28312,15 @@
           "target": "publication-2026-limits-velocity-recovery-pursue",
           "role": "Related scientific context; not a specific UAP explanation"
         }
+      },
+      {
+        "source": "mcdonald-uap-toolkit",
+        "type": "references_publication",
+        "meta": {
+          "type": "references_publication",
+          "target": "publication-2026-limits-velocity-recovery-pursue",
+          "role": "related research"
+        }
       }
     ],
     "publication-2026-machine-learning-historical-transients": [
@@ -28780,6 +28807,15 @@
           "type": "authored",
           "target": "publication-2026-six-infrared-objects-bird-wingbeat-analysis",
           "role": "co-author"
+        }
+      },
+      {
+        "source": "mcdonald-uap-toolkit",
+        "type": "references_publication",
+        "meta": {
+          "type": "references_publication",
+          "target": "publication-2026-six-infrared-objects-bird-wingbeat-analysis",
+          "role": "related research"
         }
       }
     ],
@@ -37964,6 +38000,15 @@
           "target": "parallax-apparent-motion",
           "role": "Related scientific context; not a specific UAP explanation"
         }
+      },
+      {
+        "source": "mcdonald-uap-toolkit",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "parallax-apparent-motion",
+          "role": "methodological context"
+        }
       }
     ],
     "infrared-imaging-interpretation": [
@@ -38035,6 +38080,7 @@
           "role": "Related US coverage"
         }
       }
-    ]
+    ],
+    "mcdonald-uap-toolkit": []
   }
 }

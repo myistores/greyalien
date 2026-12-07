@@ -1,0 +1,57 @@
+{
+  "id": "mcdonald-uap-toolkit",
+  "type": "research_project",
+  "name": "mcDonald UAP Toolkit",
+  "summary": "Open-source UAP video analysis toolkit created by Jacob Haqq-Misra through Project Janus at Blue Marble Space. A wind-drift test was announced December 2, 2026 and is under development, not yet validated.",
+  "destinationPage": true,
+  "visibleInDirectory": true,
+  "searchable": true,
+  "taxonomyStatus": "canonical",
+  "relationships": [
+    {
+      "type": "references_person",
+      "target": "jacob-haqq-misra",
+      "role": "creator"
+    },
+    {
+      "type": "references_topic",
+      "target": "parallax-apparent-motion",
+      "role": "methodological context"
+    },
+    {
+      "type": "references_topic",
+      "target": "image-video-analysis",
+      "role": "research method"
+    },
+    {
+      "type": "references_publication",
+      "target": "publication-2026-limits-velocity-recovery-pursue",
+      "role": "related research"
+    },
+    {
+      "type": "references_publication",
+      "target": "publication-2026-six-infrared-objects-bird-wingbeat-analysis",
+      "role": "related research"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "Official toolkit documentation",
+      "url": "https://mcdonald.bluemarblespace.org/about/",
+      "linkType": "official_website"
+    },
+    {
+      "label": "GreyAlien interactive investigation",
+      "url": "https://greyalien.com/research/is-that-ufo-flying-or-drifting-in-the-wind.html",
+      "linkType": "related_research"
+    }
+  ],
+  "referenceSources": [
+    {
+      "label": "December 2 announcement (indexed reproduction)",
+      "url": "https://www.xitter.gq/haqqmisra/status/2128136102594978119",
+      "sourceType": "social_media",
+      "role": "development_status"
+    }
+  ]
+}

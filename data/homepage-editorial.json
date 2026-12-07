@@ -1,0 +1,66 @@
+[
+  {
+    "id": "is-that-ufo-flying-or-drifting-in-the-wind",
+    "title": "Is That UFO Flying — or Simply Drifting in the Wind?",
+    "category": "Interactive investigation",
+    "url": "research/is-that-ufo-flying-or-drifting-in-the-wind.html",
+    "image": "images/uap-flight-thumbnail.jpg",
+    "teaser": "Three challenges. Can you separate wind drift from apparent flight?"
+  },
+  {
+    "id": "apollo",
+    "title": "UFO or Optical Illusion?",
+    "category": "Interactive investigation",
+    "url": "research/ufo-or-optical-illusion-space-photographs.html",
+    "image": "images/space-photo-thumbnail.jpg",
+    "teaser": "Investigate five Apollo 12 frames and photographic artifacts."
+  },
+  {
+    "id": "vault",
+    "title": "Nevada Underground Vault",
+    "category": "Government records",
+    "url": "news/pentagon-ufo-underground-nevada-vault.html",
+    "image": "images/nevada-vault-editorial.svg",
+    "teaser": "What do two 2009 BAASS reports actually establish?"
+  },
+  {
+    "id": "congress",
+    "title": "Six Unreleased UFO Files",
+    "category": "Congressional oversight",
+    "url": "news/congress-six-unreleased-ufo-files.html",
+    "image": "images/congress-files-facebook.jpg",
+    "teaser": "Six intelligence reports and the questions surrounding them."
+  },
+  {
+    "id": "canada",
+    "title": "Sky Canada Parliamentary Study",
+    "category": "Government disclosure",
+    "url": "news/canada-parliament-ufo-study-2027.html",
+    "image": "images/sky-canada-hero.jpg",
+    "teaser": "Expert hearings are expected in 2027."
+  },
+  {
+    "id": "pursue",
+    "title": "PURSUE Release 08",
+    "category": "Government records",
+    "url": "news/pursue-release-08-government-uap-records-2026.html",
+    "image": "images/pursue-release-08-editorial.png",
+    "teaser": "Explore the released files and focused analyses."
+  },
+  {
+    "id": "radar",
+    "title": "Can Earth’s atmosphere fool satellite radar?",
+    "category": "Science & technology",
+    "url": "research/can-earths-atmosphere-fool-satellite-radar.html",
+    "image": "images/radar-atmosphere-editorial.svg",
+    "teaser": "Discover how the atmosphere affects radar measurements."
+  },
+  {
+    "id": "balloon",
+    "title": "Can a weather balloon steer using wind?",
+    "category": "Science & technology",
+    "url": "research/can-weather-balloon-control-altitude-using-wind.html",
+    "image": "images/skysail-editorial.svg",
+    "teaser": "Explore altitude control and wind shear."
+  }
+]

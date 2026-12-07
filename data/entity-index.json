@@ -16294,6 +16294,18 @@
       "searchable": true,
       "taxonomyStatus": "canonical",
       "articleUrl": "/news/canada-parliament-ufo-study-2027.html"
+    },
+    {
+      "id": "mcdonald-uap-toolkit",
+      "type": "research_project",
+      "name": "mcDonald UAP Toolkit",
+      "summary": "Open-source UAP video analysis toolkit created by Jacob Haqq-Misra through Project Janus at Blue Marble Space. A wind-drift test was announced December 2, 2026 and is under development, not yet validated.",
+      "destinationPage": true,
+      "visibleInDirectory": true,
+      "searchable": true,
+      "taxonomyStatus": "canonical",
+      "_identityKey": "research_project:name:mcdonald uap toolkit",
+      "_canonicalScore": 6
     }
   ]
 }
