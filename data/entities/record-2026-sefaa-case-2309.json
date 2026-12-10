@@ -1,0 +1,32 @@
+{
+  "id": "record-2026-sefaa-case-2309",
+  "type": "document",
+  "entitySubtype": "Government Investigation",
+  "name": "SEFAA Case 2309 (Chile)",
+  "summary": "Three lights puzzled a witness in Chile. Investigators found at least six and concluded that satellite reflections explained the recording.",
+  "date": "2026-12-04",
+  "status": "Resolved by SEFAA; catalog mismatch documented",
+  "destinationPage": true,
+  "visibleInDirectory": true,
+  "searchable": true,
+  "taxonomyStatus": "canonical",
+  "articleUrl": "/research/chile-three-lights-ufo-investigation.html",
+  "relationships": [
+    {
+      "type": "references_topic",
+      "target": "aviation-safety",
+      "role": "Investigation context"
+    },
+    {
+      "type": "references_topic",
+      "target": "parallax-apparent-motion",
+      "role": "Scientific context"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SEFAA Case 2309",
+      "url": "https://sefaa.dgac.gob.cl/wp-content/uploads/2026/12/CASO-N%C2%B02309-12112026.pdf"
+    }
+  ]
+}

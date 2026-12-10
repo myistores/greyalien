@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1768,
-  "relationshipCount": 4128,
+  "entityCount": 1769,
+  "relationshipCount": 4130,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -1670,9 +1670,9 @@
       "total": 10
     },
     "aviation-safety": {
-      "incoming": 43,
+      "incoming": 44,
       "outgoing": 1,
-      "total": 44
+      "total": 45
     },
     "awacs": {
       "incoming": 1,
@@ -7110,9 +7110,9 @@
       "total": 5
     },
     "parallax-apparent-motion": {
-      "incoming": 7,
+      "incoming": 8,
       "outgoing": 4,
-      "total": 11
+      "total": 12
     },
     "paranormal-phenomena": {
       "incoming": 1,
@@ -8843,6 +8843,11 @@
       "incoming": 0,
       "outgoing": 5,
       "total": 5
+    },
+    "record-2026-sefaa-case-2309": {
+      "incoming": 0,
+      "outgoing": 2,
+      "total": 2
     }
   },
   "unresolvedRelationships": [

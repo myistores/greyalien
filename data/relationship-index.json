@@ -11122,6 +11122,15 @@
           "target": "aviation-safety",
           "role": "Study subject"
         }
+      },
+      {
+        "source": "record-2026-sefaa-case-2309",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "aviation-safety",
+          "role": "Investigation context"
+        }
       }
     ],
     "awacs": [
@@ -38008,6 +38017,15 @@
           "type": "references_topic",
           "target": "parallax-apparent-motion",
           "role": "methodological context"
+        }
+      },
+      {
+        "source": "record-2026-sefaa-case-2309",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "parallax-apparent-motion",
+          "role": "Scientific context"
         }
       }
     ],

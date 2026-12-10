@@ -16306,6 +16306,20 @@
       "taxonomyStatus": "canonical",
       "_identityKey": "research_project:name:mcdonald uap toolkit",
       "_canonicalScore": 6
+    },
+    {
+      "id": "record-2026-sefaa-case-2309",
+      "type": "document",
+      "entitySubtype": "Government Investigation",
+      "name": "SEFAA Case 2309 (Chile)",
+      "summary": "Three lights puzzled a witness in Chile. Investigators found at least six and concluded that satellite reflections explained the recording.",
+      "date": "2026-12-04",
+      "status": "Resolved by SEFAA; catalog mismatch documented",
+      "destinationPage": true,
+      "visibleInDirectory": true,
+      "searchable": true,
+      "taxonomyStatus": "canonical",
+      "articleUrl": "/research/chile-three-lights-ufo-investigation.html"
     }
   ]
 }
