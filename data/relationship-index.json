@@ -10114,6 +10114,14 @@
           "target": "aaro",
           "role": "Comparative framework"
         }
+      },
+      {
+        "source": "collection-2026-pursue-release-09",
+        "type": "references_organization",
+        "meta": {
+          "type": "references_organization",
+          "target": "aaro"
+        }
       }
     ],
     "aatip": [
@@ -11130,6 +11138,14 @@
           "type": "references_topic",
           "target": "aviation-safety",
           "role": "Investigation context"
+        }
+      },
+      {
+        "source": "collection-2026-pursue-release-09",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "aviation-safety"
         }
       }
     ],
@@ -17227,6 +17243,14 @@
           "type": "applies_to",
           "target": "department-of-defense"
         }
+      },
+      {
+        "source": "collection-2026-pursue-release-09",
+        "type": "references_organization",
+        "meta": {
+          "type": "references_organization",
+          "target": "department-of-defense"
+        }
       }
     ],
     "department-of-energy": [
@@ -18329,6 +18353,14 @@
           "type": "affiliated_with",
           "target": "federal-aviation-administration",
           "role": "Aviation-safety specialist"
+        }
+      },
+      {
+        "source": "collection-2026-pursue-release-09",
+        "type": "references_organization",
+        "meta": {
+          "type": "references_organization",
+          "target": "federal-aviation-administration"
         }
       }
     ],
@@ -26634,6 +26666,14 @@
           "target": "national-archives",
           "context": "NARA established and maintains Record Group 615."
         }
+      },
+      {
+        "source": "collection-2026-pursue-release-09",
+        "type": "references_organization",
+        "meta": {
+          "type": "references_organization",
+          "target": "national-archives"
+        }
       }
     ],
     "national-defense-authorization-act-fy2022": [
@@ -27863,6 +27903,14 @@
           "target": "project-blue-book",
           "role": "scientific consultant"
         }
+      },
+      {
+        "source": "collection-2026-pursue-release-09",
+        "type": "related_to",
+        "meta": {
+          "type": "related_to",
+          "target": "project-blue-book"
+        }
       }
     ],
     "project-on-government-oversight": [
@@ -29058,6 +29106,14 @@
           "type": "related_to",
           "target": "pursue",
           "role": "Reported request or contextual connection; original letters pending verification"
+        }
+      },
+      {
+        "source": "collection-2026-pursue-release-09",
+        "type": "contained_in",
+        "meta": {
+          "type": "contained_in",
+          "target": "pursue"
         }
       }
     ],

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1769,
-  "relationshipCount": 4130,
+  "entityCount": 1770,
+  "relationshipCount": 4137,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -1555,9 +1555,9 @@
       "total": 2
     },
     "aaro": {
-      "incoming": 47,
+      "incoming": 48,
       "outgoing": 10,
-      "total": 57
+      "total": 58
     },
     "aatip": {
       "incoming": 3,
@@ -1670,9 +1670,9 @@
       "total": 10
     },
     "aviation-safety": {
-      "incoming": 44,
+      "incoming": 45,
       "outgoing": 1,
-      "total": 45
+      "total": 46
     },
     "awacs": {
       "incoming": 1,
@@ -6140,9 +6140,9 @@
       "total": 15
     },
     "department-of-defense": {
-      "incoming": 58,
+      "incoming": 59,
       "outgoing": 7,
-      "total": 65
+      "total": 66
     },
     "department-of-energy": {
       "incoming": 2,
@@ -6305,9 +6305,9 @@
       "total": 1
     },
     "federal-aviation-administration": {
-      "incoming": 2,
+      "incoming": 3,
       "outgoing": 2,
-      "total": 4
+      "total": 5
     },
     "federal-bureau-of-investigation": {
       "incoming": 3,
@@ -7005,9 +7005,9 @@
       "total": 16
     },
     "national-archives": {
-      "incoming": 3,
+      "incoming": 4,
       "outgoing": 2,
-      "total": 5
+      "total": 6
     },
     "national-defense-authorization-act-fy2022": {
       "incoming": 2,
@@ -7145,9 +7145,9 @@
       "total": 2
     },
     "project-blue-book": {
-      "incoming": 5,
+      "incoming": 6,
       "outgoing": 3,
-      "total": 8
+      "total": 9
     },
     "project-on-government-oversight": {
       "incoming": 1,
@@ -7230,9 +7230,9 @@
       "total": 30
     },
     "pursue": {
-      "incoming": 11,
+      "incoming": 12,
       "outgoing": 6,
-      "total": 17
+      "total": 18
     },
     "queensland-saucer-nests": {
       "incoming": 1,
@@ -8848,6 +8848,11 @@
       "incoming": 0,
       "outgoing": 2,
       "total": 2
+    },
+    "collection-2026-pursue-release-09": {
+      "incoming": 0,
+      "outgoing": 7,
+      "total": 7
     }
   },
   "unresolvedRelationships": [

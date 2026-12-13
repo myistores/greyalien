@@ -1,0 +1,56 @@
+{
+  "id": "collection-2026-pursue-release-09",
+  "type": "publication",
+  "name": "PURSUE Release 09",
+  "date": "2026-12-11",
+  "url": "https://greyalien.com/news/pursue-release-09.html",
+  "summary": "Reported 81-entry government records release; inventory corroborated by independent indexes.",
+  "relationships": [
+    {
+      "type": "contained_in",
+      "target": "pursue"
+    },
+    {
+      "type": "references_organization",
+      "target": "aaro"
+    },
+    {
+      "type": "references_organization",
+      "target": "federal-aviation-administration"
+    },
+    {
+      "type": "references_organization",
+      "target": "national-archives"
+    },
+    {
+      "type": "related_to",
+      "target": "project-blue-book"
+    },
+    {
+      "type": "related_to",
+      "target": "aviation-safety"
+    },
+    {
+      "type": "references_organization",
+      "target": "department-of-defense"
+    }
+  ],
+  "relatedEntities": [
+    "pursue",
+    "aaro",
+    "federal-aviation-administration",
+    "national-archives",
+    "project-blue-book",
+    "aviation-safety",
+    "department-of-defense"
+  ],
+  "articleUrl": "/news/pursue-release-09.html",
+  "imageUrl": "/images/pursue09-hero.jpg",
+  "verificationStatus": "Independent inventory corroboration; original PDFs not audited; official DVIDS metadata accessible.",
+  "researchGaps": [
+    "John Samford",
+    "1952 Washington UFO incidents",
+    "FAA SkyWatch",
+    "Release 08 collection (no matching collection ID found)"
+  ]
+}

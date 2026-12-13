@@ -9849,6 +9849,14 @@
         "relationshipType": "timeline_connection",
         "role": "related_organization",
         "context": "Office established to investigate UAP across domains"
+      },
+      {
+        "id": "collection-2026-pursue-release-09",
+        "type": "publication",
+        "name": "PURSUE Release 09",
+        "relationshipType": "references_organization",
+        "role": "",
+        "context": ""
       }
     ],
     "aatip": [
@@ -10771,6 +10779,14 @@
         "type": "timeline_event",
         "name": "Americans for Safe Aerospace Launches as a 501(c)(3)",
         "relationshipType": "associated_topic",
+        "role": "",
+        "context": ""
+      },
+      {
+        "id": "collection-2026-pursue-release-09",
+        "type": "publication",
+        "name": "PURSUE Release 09",
+        "relationshipType": "related_to",
         "role": "",
         "context": ""
       }
@@ -16339,6 +16355,14 @@
         "relationshipType": "timeline_connection",
         "role": "announcing_organization",
         "context": "Announced AARO and its first director"
+      },
+      {
+        "id": "collection-2026-pursue-release-09",
+        "type": "publication",
+        "name": "PURSUE Release 09",
+        "relationshipType": "references_organization",
+        "role": "",
+        "context": ""
       }
     ],
     "department-of-energy": [
@@ -17318,6 +17342,14 @@
         "name": "Warren Randolph",
         "relationshipType": "affiliated_with",
         "role": "Aviation-safety specialist",
+        "context": ""
+      },
+      {
+        "id": "collection-2026-pursue-release-09",
+        "type": "publication",
+        "name": "PURSUE Release 09",
+        "relationshipType": "references_organization",
+        "role": "",
         "context": ""
       }
     ],
@@ -24621,6 +24653,14 @@
         "relationshipType": "held_by",
         "role": "",
         "context": ""
+      },
+      {
+        "id": "collection-2026-pursue-release-09",
+        "type": "publication",
+        "name": "PURSUE Release 09",
+        "relationshipType": "references_organization",
+        "role": "",
+        "context": ""
       }
     ],
     "national-defense-authorization-act-fy2022": [
@@ -25802,6 +25842,14 @@
         "relationshipType": "discussed_topic",
         "role": "",
         "context": ""
+      },
+      {
+        "id": "collection-2026-pursue-release-09",
+        "type": "publication",
+        "name": "PURSUE Release 09",
+        "relationshipType": "related_to",
+        "role": "",
+        "context": ""
       }
     ],
     "project-on-government-oversight": [
@@ -26801,6 +26849,14 @@
         "name": "Six objects reported at 480 mph in a declassified military infrared video show brightness flicker at bird wingbeat rates",
         "relationshipType": "references_organization",
         "role": "dataset program",
+        "context": ""
+      },
+      {
+        "id": "collection-2026-pursue-release-09",
+        "type": "publication",
+        "name": "PURSUE Release 09",
+        "relationshipType": "contained_in",
+        "role": "",
         "context": ""
       }
     ],

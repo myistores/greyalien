@@ -1,14 +1,2 @@
-GreyAlien V23.2 — Somewhere in the Skies 2017 Podcast Integration
-
-Deploy the complete extracted repository to the GitHub repository root.
-
-Release verification:
-1. Confirm the homepage displays the V23.2 Latest Additions and Development Updates entries.
-2. Open categories/somewhere-in-the-skies.html.
-3. Select 2017 and confirm 40 records are returned.
-4. Confirm combined year-and-topic filtering, search, sorting, and pagination work.
-5. Open several numbered and non-numbered records and confirm the entity pages load.
-6. Confirm the final archive reconciliation in V23_2_SOMEWHERE_IN_THE_SKIES_2017_INTEGRATION.md.
-
-Suggested commit:
-V23.2 Somewhere in the Skies 2017 integration
+GreyAlien V23.6D.37 — deploy complete archive to repository root after reviewing validation report. Smoke-test homepage, article, news, research and entity page.
+Baseline entries: 5404. Modified/new entries before report: 20. New entity: collection-2026-pursue-release-09; 7 validated targets and relationship types. Inherited unresolved relationships: 56; inherited index/manifest count discrepancy preserved. Original article source limitations preserved. Static links, images, JSON, sitemap and archive integrity checked. Browser and live deployment not certified. Publication date set to planned date 2026-12-12; adjust if publication delayed. TinyURL deferred. Deferred unindexed targets: [{'type': 'related_to', 'target': 'collection-2026-pursue-release-07'}]. No full graph rebuild.
