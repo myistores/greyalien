@@ -1,0 +1,48 @@
+{
+  "id": "publication-2026-scu-materials-statement",
+  "type": "publication",
+  "name": "SCU statement on alleged UAP-related materials",
+  "date": "2026-12-15",
+  "url": "https://www.explorescu.org/post/statement-from-the-scientific-coalition-for-uap-studies-regarding-the-congressional-investigation-in",
+  "summary": "Offer of independent scientific evaluation; underlying claims unverified.",
+  "relationships": [
+    {
+      "type": "references_person",
+      "target": "jake-barber"
+    },
+    {
+      "type": "references_person",
+      "target": "eric-burlison"
+    },
+    {
+      "type": "references_topic",
+      "target": "scientific-investigation"
+    },
+    {
+      "type": "references_topic",
+      "target": "scientific-evidence"
+    },
+    {
+      "type": "references_topic",
+      "target": "research-integrity"
+    }
+  ],
+  "relatedEntities": [
+    "jake-barber",
+    "eric-burlison",
+    "scientific-investigation",
+    "scientific-evidence",
+    "research-integrity"
+  ],
+  "articleUrl": "/news/scu-uap-materials-investigation.html",
+  "imageUrl": "/images/scu-hero.jpg",
+  "verificationStatus": "SCU offer verified in editorial register; alleged materials, laboratory results and individual preservation letters unverified; archived transcript used.",
+  "researchGaps": [
+    "Scientific Coalition for UAP Studies",
+    "Molecular chirality",
+    "Chain of custody",
+    "Independent replication",
+    "Material 1 (alleged)",
+    "Material 2 (alleged)"
+  ]
+}

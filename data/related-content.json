@@ -17039,6 +17039,14 @@
         "relationshipType": "features_person",
         "role": "guest",
         "context": "Featured episode participant"
+      },
+      {
+        "id": "publication-2026-scu-materials-statement",
+        "type": "publication",
+        "name": "SCU statement on alleged UAP-related materials",
+        "relationshipType": "references_person",
+        "role": "",
+        "context": ""
       }
     ],
     "eric-davis": [
@@ -21313,7 +21321,16 @@
         "context": "Participated in a plenary fireside conversation"
       }
     ],
-    "jake-barber": [],
+    "jake-barber": [
+      {
+        "id": "publication-2026-scu-materials-statement",
+        "type": "publication",
+        "name": "SCU statement on alleged UAP-related materials",
+        "relationshipType": "references_person",
+        "role": "",
+        "context": ""
+      }
+    ],
     "james-clapper": [
       {
         "id": "2026-weaponized-episode-110",
@@ -27262,6 +27279,14 @@
         "relationshipType": "discussed_topic",
         "role": "",
         "context": ""
+      },
+      {
+        "id": "publication-2026-scu-materials-statement",
+        "type": "publication",
+        "name": "SCU statement on alleged UAP-related materials",
+        "relationshipType": "references_topic",
+        "role": "",
+        "context": ""
       }
     ],
     "reverse-engineering": [
@@ -28557,6 +28582,14 @@
         "relationshipType": "discussed_topic",
         "role": "",
         "context": ""
+      },
+      {
+        "id": "publication-2026-scu-materials-statement",
+        "type": "publication",
+        "name": "SCU statement on alleged UAP-related materials",
+        "relationshipType": "references_topic",
+        "role": "",
+        "context": ""
       }
     ],
     "scientific-investigation": [
@@ -29189,6 +29222,14 @@
         "type": "topic",
         "name": "Waste-Heat Technosignatures",
         "relationshipType": "associated_topic",
+        "role": "",
+        "context": ""
+      },
+      {
+        "id": "publication-2026-scu-materials-statement",
+        "type": "publication",
+        "name": "SCU statement on alleged UAP-related materials",
+        "relationshipType": "references_topic",
         "role": "",
         "context": ""
       }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1770,
-  "relationshipCount": 4137,
+  "entityCount": 1771,
+  "relationshipCount": 4142,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -6240,9 +6240,9 @@
       "total": 2
     },
     "eric-burlison": {
-      "incoming": 6,
+      "incoming": 7,
       "outgoing": 2,
-      "total": 8
+      "total": 9
     },
     "eric-davis": {
       "incoming": 3,
@@ -6555,9 +6555,9 @@
       "total": 14
     },
     "jake-barber": {
-      "incoming": 0,
+      "incoming": 1,
       "outgoing": 3,
-      "total": 3
+      "total": 4
     },
     "james-clapper": {
       "incoming": 1,
@@ -7280,9 +7280,9 @@
       "total": 3
     },
     "research-integrity": {
-      "incoming": 1,
+      "incoming": 2,
       "outgoing": 0,
-      "total": 1
+      "total": 2
     },
     "reverse-engineering": {
       "incoming": 3,
@@ -7410,14 +7410,14 @@
       "total": 1
     },
     "scientific-evidence": {
-      "incoming": 1,
+      "incoming": 2,
       "outgoing": 0,
-      "total": 1
+      "total": 2
     },
     "scientific-investigation": {
-      "incoming": 80,
+      "incoming": 81,
       "outgoing": 3,
-      "total": 83
+      "total": 84
     },
     "scott-bray": {
       "incoming": 0,
@@ -8853,6 +8853,11 @@
       "incoming": 0,
       "outgoing": 7,
       "total": 7
+    },
+    "publication-2026-scu-materials-statement": {
+      "incoming": 0,
+      "outgoing": 5,
+      "total": 5
     }
   },
   "unresolvedRelationships": [

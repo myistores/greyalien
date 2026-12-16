@@ -18012,6 +18012,14 @@
           "target": "eric-burlison",
           "role": "Reported request or contextual connection; original letters pending verification"
         }
+      },
+      {
+        "source": "publication-2026-scu-materials-statement",
+        "type": "references_person",
+        "meta": {
+          "type": "references_person",
+          "target": "eric-burlison"
+        }
       }
     ],
     "eric-davis": [
@@ -22828,7 +22836,16 @@
         }
       }
     ],
-    "jake-barber": [],
+    "jake-barber": [
+      {
+        "source": "publication-2026-scu-materials-statement",
+        "type": "references_person",
+        "meta": {
+          "type": "references_person",
+          "target": "jake-barber"
+        }
+      }
+    ],
     "james-clapper": [
       {
         "source": "2026-weaponized-episode-110",
@@ -29564,6 +29581,14 @@
           "type": "discussed_topic",
           "target": "research-integrity"
         }
+      },
+      {
+        "source": "publication-2026-scu-materials-statement",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "research-integrity"
+        }
       }
     ],
     "reverse-engineering": [
@@ -31123,6 +31148,14 @@
           "type": "discussed_topic",
           "target": "scientific-evidence"
         }
+      },
+      {
+        "source": "publication-2026-scu-materials-statement",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "scientific-evidence"
+        }
       }
     ],
     "scientific-investigation": [
@@ -31787,6 +31820,14 @@
           "type": "related_to",
           "target": "scientific-investigation",
           "role": "Documentary context; proposed facility, not verified construction or recovery"
+        }
+      },
+      {
+        "source": "publication-2026-scu-materials-statement",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "scientific-investigation"
         }
       }
     ],
