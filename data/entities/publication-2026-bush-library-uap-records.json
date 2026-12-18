@@ -1,0 +1,36 @@
+{
+  "id": "publication-2026-bush-library-uap-records",
+  "type": "publication",
+  "name": "Bush Presidential Library UAP records collection 2026-0174-P",
+  "url": "https://www.georgewbushlibrary.gov/research/finding-aids/unidentified-anomalous-phenomena",
+  "summary": "Selective archival collection; does not authenticate claims within correspondence.",
+  "relationships": [
+    {
+      "type": "references_topic",
+      "target": "area-51"
+    },
+    {
+      "type": "references_topic",
+      "target": "national-archives"
+    },
+    {
+      "type": "references_topic",
+      "target": "the-black-vault"
+    }
+  ],
+  "relatedEntities": [
+    "area-51",
+    "national-archives",
+    "the-black-vault"
+  ],
+  "articleUrl": "/news/bush-presidential-library-ufo-files.html",
+  "imageUrl": "/images/bush-hero.jpg",
+  "verificationStatus": "Official collection and selected documents reviewed in editorial register; final dispositions, opening date and FOIA delays not independently established.",
+  "researchGaps": [
+    "George W. Bush",
+    "George W. Bush Presidential Library",
+    "Presidential Records Act",
+    "FY2024 NDAA",
+    "Resource Conservation and Recovery Act"
+  ]
+}

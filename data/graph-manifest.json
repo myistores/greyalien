@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1771,
-  "relationshipCount": 4142,
+  "entityCount": 1772,
+  "relationshipCount": 4145,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -1650,9 +1650,9 @@
       "total": 9
     },
     "area-51": {
-      "incoming": 15,
+      "incoming": 16,
       "outgoing": 0,
-      "total": 15
+      "total": 16
     },
     "ask-a-pol": {
       "incoming": 2,
@@ -7005,9 +7005,9 @@
       "total": 16
     },
     "national-archives": {
-      "incoming": 4,
+      "incoming": 5,
       "outgoing": 2,
-      "total": 6
+      "total": 7
     },
     "national-defense-authorization-act-fy2022": {
       "incoming": 2,
@@ -7545,9 +7545,9 @@
       "total": 1
     },
     "the-black-vault": {
-      "incoming": 1,
+      "incoming": 2,
       "outgoing": 2,
-      "total": 3
+      "total": 4
     },
     "the-day-after-roswell": {
       "incoming": 3,
@@ -8858,6 +8858,11 @@
       "incoming": 0,
       "outgoing": 5,
       "total": 5
+    },
+    "publication-2026-bush-library-uap-records": {
+      "incoming": 0,
+      "outgoing": 3,
+      "total": 3
     }
   },
   "unresolvedRelationships": [

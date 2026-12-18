@@ -10365,6 +10365,14 @@
         "relationshipType": "timeline_connection",
         "role": "associated_location",
         "context": "Broader Nevada test-site context"
+      },
+      {
+        "id": "publication-2026-bush-library-uap-records",
+        "type": "publication",
+        "name": "Bush Presidential Library UAP records collection 2026-0174-P",
+        "relationshipType": "references_topic",
+        "role": "",
+        "context": ""
       }
     ],
     "ask-a-pol": [
@@ -24678,6 +24686,14 @@
         "relationshipType": "references_organization",
         "role": "",
         "context": ""
+      },
+      {
+        "id": "publication-2026-bush-library-uap-records",
+        "type": "publication",
+        "name": "Bush Presidential Library UAP records collection 2026-0174-P",
+        "relationshipType": "references_topic",
+        "role": "",
+        "context": ""
       }
     ],
     "national-defense-authorization-act-fy2022": [
@@ -30189,6 +30205,14 @@
         "type": "publication",
         "name": "AARO FOIA Determination on Five UAP/USO Case Records",
         "relationshipType": "documented_by",
+        "role": "",
+        "context": ""
+      },
+      {
+        "id": "publication-2026-bush-library-uap-records",
+        "type": "publication",
+        "name": "Bush Presidential Library UAP records collection 2026-0174-P",
+        "relationshipType": "references_topic",
         "role": "",
         "context": ""
       }
