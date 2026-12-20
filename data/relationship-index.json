@@ -29148,6 +29148,14 @@
           "type": "contained_in",
           "target": "pursue"
         }
+      },
+      {
+        "source": "publication-2026-australian-diplomatic-uap-records",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "pursue"
+        }
       }
     ],
     "queensland-saucer-nests": [

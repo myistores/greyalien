@@ -1,0 +1,26 @@
+{
+  "id": "publication-2026-australian-diplomatic-uap-records",
+  "type": "publication",
+  "name": "Australian diplomatic UAP records LEX14440",
+  "url": "https://www.dfat.gov.au/sites/default/files/dfat-foi-lex14440_0.pdf",
+  "summary": "Four routine diplomatic reports about public US UAP releases.",
+  "relationships": [
+    {
+      "type": "references_topic",
+      "target": "pursue"
+    }
+  ],
+  "relatedEntities": [
+    "pursue"
+  ],
+  "articleUrl": "/news/australian-diplomatic-ufo-files.html",
+  "imageUrl": "/images/australia-hero.jpg",
+  "verificationStatus": "Four routine diplomatic reports verified in editorial register; no intelligence coordination established.",
+  "researchGaps": [
+    "Australia",
+    "DFAT",
+    "Australian Embassy Washington",
+    "Department of War",
+    "Freedom of Information Act 1982"
+  ]
+}

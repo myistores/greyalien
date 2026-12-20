@@ -26891,6 +26891,14 @@
         "relationshipType": "contained_in",
         "role": "",
         "context": ""
+      },
+      {
+        "id": "publication-2026-australian-diplomatic-uap-records",
+        "type": "publication",
+        "name": "Australian diplomatic UAP records LEX14440",
+        "relationshipType": "references_topic",
+        "role": "",
+        "context": ""
       }
     ],
     "queensland-saucer-nests": [

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1772,
-  "relationshipCount": 4145,
+  "entityCount": 1773,
+  "relationshipCount": 4146,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -7230,9 +7230,9 @@
       "total": 30
     },
     "pursue": {
-      "incoming": 12,
+      "incoming": 13,
       "outgoing": 6,
-      "total": 18
+      "total": 19
     },
     "queensland-saucer-nests": {
       "incoming": 1,
@@ -8863,6 +8863,11 @@
       "incoming": 0,
       "outgoing": 3,
       "total": 3
+    },
+    "publication-2026-australian-diplomatic-uap-records": {
+      "incoming": 0,
+      "outgoing": 1,
+      "total": 1
     }
   },
   "unresolvedRelationships": [
