@@ -18588,6 +18588,14 @@
           "target": "galileo-project",
           "role": "research collaborator / author"
         }
+      },
+      {
+        "source": "publication-2026-galileo-triangulation",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "galileo-project"
+        }
       }
     ],
     "garry-nolan": [
@@ -31853,6 +31861,14 @@
           "type": "references_topic",
           "target": "scientific-investigation"
         }
+      },
+      {
+        "source": "publication-2026-galileo-triangulation",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "scientific-investigation"
+        }
       }
     ],
     "scott-bray": [],
@@ -38202,6 +38218,14 @@
           "type": "related_to",
           "target": "infrared-imaging-interpretation",
           "role": "Scientific context; no specific UAP explanation implied"
+        }
+      },
+      {
+        "source": "publication-2026-galileo-triangulation",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "infrared-imaging-interpretation"
         }
       }
     ],

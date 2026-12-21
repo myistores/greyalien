@@ -1,0 +1,29 @@
+{
+  "id": "publication-2026-galileo-triangulation",
+  "type": "publication",
+  "name": "An Assessment of the Triangulation Capabilities of a Multi-Site All-Sky Infrared Camera Array",
+  "url": "https://doi.org/10.3390/s26247881",
+  "summary": "Inside the Galileo Project’s infrared observing network, its latest scientific results and the search for reliable evidence of unexplained aerial phenomena.",
+  "relationships": [
+    {
+      "type": "references_topic",
+      "target": "galileo-project"
+    },
+    {
+      "type": "references_topic",
+      "target": "infrared-imaging-interpretation"
+    },
+    {
+      "type": "references_topic",
+      "target": "scientific-investigation"
+    }
+  ],
+  "relatedEntities": [
+    "galileo-project",
+    "infrared-imaging-interpretation",
+    "scientific-investigation"
+  ],
+  "articleUrl": "/news/galileo-project-watching-the-skies.html",
+  "imageUrl": "/images/galileo-hero.jpg",
+  "verificationStatus": "Editorial source register reports no confirmed anomalous trajectories in selected sample; original source not re-fetched in integration."
+}

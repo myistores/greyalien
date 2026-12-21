@@ -740,3 +740,6 @@ Migrated 257 podcast episodes and four series entities to the universal official
 - Added Kirkpatrick AARO case-release reporting with attribution and illustration caveat.
 - Added NVIDIA agentic-AI SETI research reference and scientific limitations.
 - Linked both to permanent Research Library records and updated site entry points.
+
+## V23.6D.41 — Galileo Project Cinematic Edition
+Static article links, image files, JSON and sitemap validated. Baseline retained. New publication linked to galileo-project, infrared-imaging-interpretation, scientific-investigation. Existing graph count discrepancies and unresolved relationships retained. No full graph rebuild or browser/live validation. Artwork is generated concept art; observatory image is a crop of hero, not an independent image. Source verification inherited from editorial register. Publication date planned 2026-12-21. Full semantic duplicate audit not certified; exact new slug and publication ID checked.

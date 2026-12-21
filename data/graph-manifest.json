@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1773,
-  "relationshipCount": 4146,
+  "entityCount": 1774,
+  "relationshipCount": 4149,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -6350,9 +6350,9 @@
       "total": 3
     },
     "galileo-project": {
-      "incoming": 12,
+      "incoming": 13,
       "outgoing": 3,
-      "total": 15
+      "total": 16
     },
     "garry-nolan": {
       "incoming": 6,
@@ -6515,9 +6515,9 @@
       "total": 3
     },
     "infrared-imaging-interpretation": {
-      "incoming": 5,
+      "incoming": 6,
       "outgoing": 4,
-      "total": 9
+      "total": 10
     },
     "instantaneous-acceleration": {
       "incoming": 1,
@@ -7415,9 +7415,9 @@
       "total": 2
     },
     "scientific-investigation": {
-      "incoming": 81,
+      "incoming": 82,
       "outgoing": 3,
-      "total": 84
+      "total": 85
     },
     "scott-bray": {
       "incoming": 0,
@@ -8868,6 +8868,11 @@
       "incoming": 0,
       "outgoing": 1,
       "total": 1
+    },
+    "publication-2026-galileo-triangulation": {
+      "incoming": 0,
+      "outgoing": 3,
+      "total": 3
     }
   },
   "unresolvedRelationships": [
