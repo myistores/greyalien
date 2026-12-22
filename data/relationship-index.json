@@ -18478,6 +18478,14 @@
           "target": "gaia",
           "role": "Program host and guest"
         }
+      },
+      {
+        "source": "publication-2026-hephaistos-radio-candidate-d",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "gaia"
+        }
       }
     ],
     "galileo-project": [
@@ -18591,6 +18599,14 @@
       },
       {
         "source": "publication-2026-galileo-triangulation",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "galileo-project"
+        }
+      },
+      {
+        "source": "publication-2026-hephaistos-radio-candidate-d",
         "type": "references_topic",
         "meta": {
           "type": "references_topic",
@@ -31869,6 +31885,14 @@
           "type": "references_topic",
           "target": "scientific-investigation"
         }
+      },
+      {
+        "source": "publication-2026-hephaistos-radio-candidate-d",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
+          "target": "scientific-investigation"
+        }
       }
     ],
     "scott-bray": [],
@@ -32872,6 +32896,14 @@
         "type": "addresses_topic",
         "meta": {
           "type": "addresses_topic",
+          "target": "technosignatures"
+        }
+      },
+      {
+        "source": "publication-2026-hephaistos-radio-candidate-d",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
           "target": "technosignatures"
         }
       }
@@ -36423,6 +36455,14 @@
         "type": "addresses_topic",
         "meta": {
           "type": "addresses_topic",
+          "target": "waste-heat-technosignatures"
+        }
+      },
+      {
+        "source": "publication-2026-hephaistos-radio-candidate-d",
+        "type": "references_topic",
+        "meta": {
+          "type": "references_topic",
           "target": "waste-heat-technosignatures"
         }
       }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "entityCount": 1774,
-  "relationshipCount": 4149,
+  "entityCount": 1775,
+  "relationshipCount": 4154,
   "unresolvedRelationshipCount": 56,
   "connectionCounts": {
     "1946-scandinavian-ghost-rockets": {
@@ -6345,14 +6345,14 @@
       "total": 0
     },
     "gaia": {
-      "incoming": 3,
+      "incoming": 4,
       "outgoing": 0,
-      "total": 3
+      "total": 4
     },
     "galileo-project": {
-      "incoming": 13,
+      "incoming": 14,
       "outgoing": 3,
-      "total": 16
+      "total": 17
     },
     "garry-nolan": {
       "incoming": 6,
@@ -7415,9 +7415,9 @@
       "total": 2
     },
     "scientific-investigation": {
-      "incoming": 82,
+      "incoming": 83,
       "outgoing": 3,
-      "total": 85
+      "total": 86
     },
     "scott-bray": {
       "incoming": 0,
@@ -7535,9 +7535,9 @@
       "total": 4
     },
     "technosignatures": {
-      "incoming": 19,
+      "incoming": 20,
       "outgoing": 4,
-      "total": 23
+      "total": 24
     },
     "that-ufo-podcast": {
       "incoming": 0,
@@ -8735,9 +8735,9 @@
       "total": 3
     },
     "waste-heat-technosignatures": {
-      "incoming": 1,
+      "incoming": 2,
       "outgoing": 3,
-      "total": 4
+      "total": 5
     },
     "wayne-pacelle": {
       "incoming": 1,
@@ -8873,6 +8873,11 @@
       "incoming": 0,
       "outgoing": 3,
       "total": 3
+    },
+    "publication-2026-hephaistos-radio-candidate-d": {
+      "incoming": 0,
+      "outgoing": 5,
+      "total": 5
     }
   },
   "unresolvedRelationships": [

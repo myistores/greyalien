@@ -16350,6 +16350,45 @@
       "type": "publication",
       "name": "An Assessment of the Triangulation Capabilities of a Multi-Site All-Sky Infrared Camera Array",
       "summary": "Inside the Galileo Project’s infrared observing network, its latest scientific results and the search for reliable evidence of unexplained aerial phenomena."
+    },
+    {
+      "id": "publication-2026-hephaistos-radio-candidate-d",
+      "type": "publication",
+      "name": "A Radio Source Near Dyson Sphere Candidate D",
+      "url": "https://arxiv.org/abs/2612.25796",
+      "summary": "Explore Project Hephaistos, Dyson swarms, infrared mysteries and the scientific search for extraterrestrial technology.",
+      "relationships": [
+        {
+          "type": "references_topic",
+          "target": "galileo-project"
+        },
+        {
+          "type": "references_topic",
+          "target": "technosignatures"
+        },
+        {
+          "type": "references_topic",
+          "target": "waste-heat-technosignatures"
+        },
+        {
+          "type": "references_topic",
+          "target": "gaia"
+        },
+        {
+          "type": "references_topic",
+          "target": "scientific-investigation"
+        }
+      ],
+      "relatedEntities": [
+        "galileo-project",
+        "technosignatures",
+        "waste-heat-technosignatures",
+        "gaia",
+        "scientific-investigation"
+      ],
+      "articleUrl": "/news/project-hephaistos-distant-star.html",
+      "imageUrl": "/images/hephaistos-hero.jpg",
+      "verificationStatus": "Editorial source register; integration did not independently retrieve papers."
     }
   ]
 }

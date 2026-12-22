@@ -1,3 +1,6 @@
+## V23.6D.42 — Project Hephaistos
+Integrated editorial article, supplied artwork, homepage, news, research, publication record and Galileo cross-link.
+
 # V23.6D.18 — RAF Lakenheath investigation ingestion
 
 Baseline: V23.6D.17.1. One new news card, one original editorial image, one news article, one investigation record, one historical-case record.

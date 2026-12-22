@@ -1,0 +1,58 @@
+{
+  "proposed_edges": [
+    {
+      "source": "Project Hephaistos",
+      "relationship": "searches for",
+      "target": "Dyson swarms"
+    },
+    {
+      "source": "Project Hephaistos",
+      "relationship": "uses",
+      "target": "Gaia"
+    },
+    {
+      "source": "Project Hephaistos",
+      "relationship": "uses",
+      "target": "WISE"
+    },
+    {
+      "source": "Project Hephaistos",
+      "relationship": "uses",
+      "target": "2MASS"
+    },
+    {
+      "source": "Project Hephaistos",
+      "relationship": "investigates",
+      "target": "Technosignatures"
+    },
+    {
+      "source": "Project Hephaistos",
+      "relationship": "has candidate",
+      "target": "Candidate F"
+    },
+    {
+      "source": "Project Hephaistos",
+      "relationship": "has candidate",
+      "target": "Candidate I"
+    },
+    {
+      "source": "Project Hephaistos",
+      "relationship": "methodological parallel",
+      "target": "Galileo Project"
+    },
+    {
+      "source": "James Webb Space Telescope",
+      "relationship": "resolved infrared source of",
+      "target": "Candidate D"
+    },
+    {
+      "source": "James Webb Space Telescope",
+      "relationship": "resolved infrared source of",
+      "target": "Candidate E"
+    }
+  ],
+  "related_articles": [
+    "Galileo Project \u2014 They\u2019re Watching the Skies"
+  ],
+  "note": "Proposed relationships only; resolve IDs in Segment B."
+}
