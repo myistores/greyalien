@@ -1,0 +1,54 @@
+{
+  "status": "proposed",
+  "entity": "Sandia Mountains encounter (2025)",
+  "relationships": [
+    {
+      "target": "INSCOM",
+      "relation": "reported_in_records_attributed_to"
+    },
+    {
+      "target": "FOIA 0533F-26",
+      "relation": "indexed_in"
+    },
+    {
+      "target": "New Mexico",
+      "relation": "reported_location"
+    },
+    {
+      "target": "Cylindrical UAP",
+      "relation": "reported_morphology"
+    },
+    {
+      "target": "Infrared observations",
+      "relation": "reported_characteristic"
+    },
+    {
+      "target": "Aviation safety",
+      "relation": "relevant_to"
+    },
+    {
+      "target": "Galileo Project",
+      "relation": "methodological_comparison"
+    },
+    {
+      "target": "Project Hephaistos",
+      "relation": "methodological_comparison"
+    },
+    {
+      "target": "PURSUE Release 09",
+      "relation": "related_documentary_research"
+    },
+    {
+      "target": "SCU Statement",
+      "relation": "related_evidence_evaluation"
+    },
+    {
+      "target": "Australian Diplomatic Records",
+      "relation": "related_documentary_research"
+    },
+    {
+      "target": "AARO",
+      "relation": "potential_followup_agency"
+    }
+  ]
+}

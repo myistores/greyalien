@@ -1,0 +1,1 @@
+Primary PDF supplied and examined. Evidence exhibits integrated; provisional notice removed. Independent scientific references and supporting art remain deferred. Graph links limited to existing canonical IDs. Browser/live validation not performed.

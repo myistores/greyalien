@@ -1,0 +1,33 @@
+{
+  "id": "case-2025-sandia-mountains-encounter",
+  "type": "case",
+  "name": "Sandia Mountains encounter (2025)",
+  "summary": "Explore the reported Sandia Mountains helicopter encounter, Army intelligence records and the scientific questions that remain.",
+  "relationships": [
+    {
+      "type": "references_topic",
+      "target": "aaro"
+    },
+    {
+      "type": "references_topic",
+      "target": "aviation-safety"
+    },
+    {
+      "type": "references_topic",
+      "target": "galileo-project"
+    },
+    {
+      "type": "references_topic",
+      "target": "scientific-investigation"
+    }
+  ],
+  "relatedEntities": [
+    "aaro",
+    "aviation-safety",
+    "galileo-project",
+    "scientific-investigation"
+  ],
+  "articleUrl": "/news/sandia-mountains-encounter.html",
+  "imageUrl": "/images/sandia-hero.jpg",
+  "verificationStatus": "Reported encounter; primary document verification outstanding"
+}
